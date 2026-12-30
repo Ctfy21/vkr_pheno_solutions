@@ -213,6 +213,13 @@ h1, h2 { text-wrap: balance; }
 .fund { background: var(--tint-elev); border-bottom: 1px solid var(--tint-rule); padding: 24px var(--pad); }
 .fund .inner { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
 .fund p { flex: 1 1 420px; min-width: 0; font-size: 16px; color: var(--tint-ink-soft); }
+.fund-partners { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 100%; }
+.fund-logo.fund-platform { background: #8500e8; }
+.fund-logo.fund-platform img { width: 79px; height: 60px; }
+@media (max-width: 360px) {
+  .fund-partners .fund-logo { padding: 6px 8px; }
+  .fund-partners .fund-logo img { height: 52px; width: auto; }
+}
 .fund-logo { flex: 0 0 auto; background: #fff; border-radius: 8px; padding: 8px 14px; line-height: 0; }
 .fund-logo img { display: block; height: 60px; width: auto; }
 
